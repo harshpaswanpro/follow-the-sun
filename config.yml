@@ -1,0 +1,28 @@
+# A 2 MW electrolyser next to a 5 MW solar field, making hydrogen for a buyer who wants
+# the same amount delivered every day. The sun does not care about that.
+days: 365
+mw: 5.0               # solar array, megawatts
+stackMW: 2.0          # electrolyser, megawatts
+turndown: 0.20        # the lowest load the stack will hold
+bestLoad: 0.55        # where the stack is at its most efficient
+kwhKgBest: 48.5       # kWh a kilogram at that load
+kwhKgSpread: 9.0      # how much worse it gets away from that load
+warmKwh: 260          # kWh to bring a cold stack back up
+startWear: 9          # hours of stack life a cold start costs
+lifeHours: 62000      # hours before the stack is done
+stackRs: 92000000     # rupees for the stack
+fadePer1000: 0.006    # efficiency lost per 1000 hours run
+gridRs: 6.4           # rupees a kWh from the grid
+solarRs: 2.7          # rupees a kWh from the array, all in
+demandKg: 430         # kilograms the buyer wants a day
+bufferKg: 1400         # what the tank holds
+greyRs: 430           # rupees a kilogram to buy in hydrogen when short
+cloud: 0.26           # how much the weather varies day to day
+monsoon: 0.30         # how much the monsoon months cut output
+rules:
+  sun: {name: "Run on the sun and stop when it goes"}
+  never: {name: "Never stop: hold minimum load overnight"}
+  flat: {name: "Run flat out all day on solar and grid"}
+  smart: {name: "Follow the sun, top up from the grid only when the tank is low"}
+runs: 25
+gain: 0.08            # what a better electrode would take off the energy per kilogram

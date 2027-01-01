@@ -1,0 +1,286 @@
+{
+ "cfg": {
+  "days": 365,
+  "mw": 5.0,
+  "stackMW": 2.0,
+  "turndown": 0.2,
+  "bestLoad": 0.55,
+  "kwhKgBest": 48.5,
+  "kwhKgSpread": 9.0,
+  "warmKwh": 260,
+  "startWear": 9,
+  "lifeHours": 62000,
+  "stackRs": 92000000,
+  "fadePer1000": 0.006,
+  "gridRs": 6.4,
+  "solarRs": 2.7,
+  "demandKg": 430,
+  "bufferKg": 1400,
+  "greyRs": 430,
+  "cloud": 0.26,
+  "monsoon": 0.3,
+  "rules": {
+   "sun": {
+    "name": "Run on the sun and stop when it goes"
+   },
+   "never": {
+    "name": "Never stop: hold minimum load overnight"
+   },
+   "flat": {
+    "name": "Run flat out all day on solar and grid"
+   },
+   "smart": {
+    "name": "Follow the sun, top up from the grid only when the tank is low"
+   }
+  },
+  "runs": 25,
+  "gain": 0.08
+ },
+ "rows": [
+  {
+   "kg": 126968.38487348502,
+   "short": 29281.615126514997,
+   "starts": 365.0,
+   "hours": 7286.72,
+   "grid": 94.90000000000003,
+   "sun": 6917.82152238227,
+   "rupees": 42689124.8728981,
+   "perKg": 334.3810851149296,
+   "gridShare": 0.013532708852094765,
+   "rule": "sun",
+   "name": "Run on the sun and stop when it goes"
+  },
+  {
+   "kg": 162003.01014971652,
+   "short": 9.463035396925358,
+   "starts": 1.0,
+   "hours": 8769.0,
+   "grid": 1899.4719461350128,
+   "sun": 6921.9215762472595,
+   "rupees": 43861942.33248139,
+   "perKg": 279.48127903921386,
+   "gridShare": 0.21532714946189435,
+   "rule": "never",
+   "name": "Never stop: hold minimum load overnight"
+  },
+  {
+   "kg": 163180.4851908861,
+   "short": 0.0,
+   "starts": 365.0,
+   "hours": 7838.0,
+   "grid": 5764.619488700633,
+   "sun": 3436.280511299367,
+   "rupees": 57802102.75335363,
+   "perKg": 368.28354732942745,
+   "gridShare": 0.6265277840972767,
+   "rule": "flat",
+   "name": "Run flat out all day on solar and grid"
+  },
+  {
+   "kg": 156933.32988565485,
+   "short": 0.0,
+   "starts": 702.8,
+   "hours": 11765.32,
+   "grid": 1769.5144513762975,
+   "sun": 6917.955395657179,
+   "rupees": 47461588.83127624,
+   "perKg": 302.39941912249907,
+   "gridShare": 0.20368721135969367,
+   "rule": "smart",
+   "name": "Follow the sun, top up from the grid only when the tank is low"
+  }
+ ],
+ "gains": {
+  "sun": {
+   "kg": 137759.1268335071,
+   "short": 18490.873166492875,
+   "starts": 365.0,
+   "hours": 7286.72,
+   "grid": 94.90000000000003,
+   "sun": 6917.82152238227,
+   "rupees": 38049105.830088586,
+   "perKg": 274.80943643803937,
+   "gridShare": 0.013532708852094765,
+   "rule": "sun",
+   "name": "Run on the sun and stop when it goes"
+  },
+  "never": {
+   "kg": 173909.40376926403,
+   "short": 0.0,
+   "starts": 1.0,
+   "hours": 8769.0,
+   "grid": 1899.4719461350128,
+   "sun": 6843.101212756608,
+   "rupees": 43645058.24583595,
+   "perKg": 278.0825628915958,
+   "gridShare": 0.2172683321170073,
+   "rule": "never",
+   "name": "Never stop: hold minimum load overnight"
+  },
+  "flat": {
+   "kg": 164317.7884954251,
+   "short": 0.0,
+   "starts": 365.0,
+   "hours": 7507.0,
+   "grid": 5754.745049222049,
+   "sun": 2784.1549507779505,
+   "rupees": 55487006.03696029,
+   "perKg": 353.53301074839305,
+   "gridShare": 0.6739445419459236,
+   "rule": "flat",
+   "name": "Run flat out all day on solar and grid"
+  },
+  "smart": {
+   "kg": 156960.88857092295,
+   "short": 0.0,
+   "starts": 713.52,
+   "hours": 11301.28,
+   "grid": 1153.0938648872939,
+   "sun": 6917.865749230185,
+   "rupees": 42827679.54852276,
+   "perKg": 272.8746705863191,
+   "gridShare": 0.142870764911396,
+   "rule": "smart",
+   "name": "Follow the sun, top up from the grid only when the tank is low"
+  }
+ },
+ "gain": 0.08,
+ "curve": [
+  {
+   "load": 0.0,
+   "kwhKg": null
+  },
+  {
+   "load": 0.05,
+   "kwhKg": null
+  },
+  {
+   "load": 0.1,
+   "kwhKg": null
+  },
+  {
+   "load": 0.15,
+   "kwhKg": null
+  },
+  {
+   "load": 0.2,
+   "kwhKg": 52.14
+  },
+  {
+   "load": 0.25,
+   "kwhKg": 51.18
+  },
+  {
+   "load": 0.3,
+   "kwhKg": 50.36
+  },
+  {
+   "load": 0.35,
+   "kwhKg": 49.69
+  },
+  {
+   "load": 0.4,
+   "kwhKg": 49.17
+  },
+  {
+   "load": 0.45,
+   "kwhKg": 48.8
+  },
+  {
+   "load": 0.5,
+   "kwhKg": 48.57
+  },
+  {
+   "load": 0.55,
+   "kwhKg": 48.5
+  },
+  {
+   "load": 0.6,
+   "kwhKg": 48.57
+  },
+  {
+   "load": 0.65,
+   "kwhKg": 48.8
+  },
+  {
+   "load": 0.7,
+   "kwhKg": 49.17
+  },
+  {
+   "load": 0.75,
+   "kwhKg": 49.69
+  },
+  {
+   "load": 0.8,
+   "kwhKg": 50.36
+  },
+  {
+   "load": 0.85,
+   "kwhKg": 51.18
+  },
+  {
+   "load": 0.9,
+   "kwhKg": 52.14
+  },
+  {
+   "load": 0.95,
+   "kwhKg": 53.26
+  },
+  {
+   "load": 1.0,
+   "kwhKg": 54.52
+  }
+ ],
+ "clear": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  1.242,
+  2.399,
+  3.392,
+  4.155,
+  4.634,
+  4.797,
+  4.634,
+  4.155,
+  3.392,
+  2.399,
+  1.242,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cloudy": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.44,
+  0.851,
+  1.203,
+  1.473,
+  1.643,
+  1.701,
+  1.643,
+  1.473,
+  1.203,
+  0.851,
+  0.44,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ]
+}
